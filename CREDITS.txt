@@ -1,0 +1,15 @@
+HanziRU 0.2.3
+Еженедельное дополнение FreeDict + WikDict zho-rus — CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Данные и алгоритм отбора — https://github.com/radon2209-ops/HanziRU. Взяты отдельные русские значения, написание упрощено, добавлен пиньинь. Запросы к GitHub выполняются без слов и адресов посещённых страниц.
+Словарная база dict.json — CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Авторы статей русского Викисловаря, https://ru.wiktionary.org/ через https://kaikki.org/ruwiktionary/ (Wiktextract, Tatu Ylönen). Разделы «Китайский (Гуаньхуа)» и «Китайский иероглиф». История авторства доступна по ссылке «Викисловарь» → «История». Поле 7 каждой записи содержит исходные написания.
+Значения отобраны, объединены и частично отредактированы или дополнены. Пиньинь вычислен pypinyin, варианты написания — OpenCC. Возможны ошибки, особенно в чтениях многозначных знаков.
+Уровни HSK 3.0 — https://github.com/ivankra/hsk30 (4ff9e3915ce87baaecd7ebe263085573a4ea3192), MIT, см. HSK-LICENSE.txt.
+
+Словарное дополнение words/ и aliases.json — CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+CC-CEDICT, авторы и редакторы CC-CEDICT, MDBG, 01.01.2027, https://www.mdbg.net/chinese/dictionary?page=cedict
+FreeDict + WikDict zho-rus 2026.12.07, участники Wiktionary и Karl Bartel, https://download.freedict.org/dictionaries/zho-rus/
+Изменения — отбор, объединение написаний, упрощение толкований, преобразование пиньиня, сопоставление русских значений, частичный перевод первой или двух первых глосс с английского. Ссылочные статьи могут указывать на другую форму.
+Машинный перевод — Helsinki-NLP OPUS-MT en-ru (2020-02-11), https://huggingface.co/Helsinki-NLP/opus-mt-en-ru, CTranslate2. Веса модели не входят в расширение.
+Часть коротких русских подсказок создана ИИ непосредственно по китайским словам. Дополнительные статьи не проходили сплошную словарную проверку. Смешанные чтения, имена собственные и многозначность требуют сверки.
+
